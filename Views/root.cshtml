@@ -2,9 +2,8 @@
 @using ContentModels = Umbraco.Cms.Web.Common.PublishedModels;
 
 @{
-    Layout = null; // this is the top-level layout
+    Layout = null;
     var metaDescription = Model?.Value<string>("metaDescription") ?? "";
-    
 }
 
 <!DOCTYPE html>
@@ -14,10 +13,11 @@
     <meta charset="utf-8" />
     <meta name="description" content="@metaDescription" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-
+ 
     <title>UmbracoSections</title>
 
     <link rel="stylesheet" href="/css/main.css" />
+    @RenderSection("Styles", required: false)
 
 </head>
 <body>
@@ -26,7 +26,9 @@
         @RenderBody()
     </main>
 
+
     <script src="/js/main.js"></script>
+    @RenderSection("Scripts", required: false)
 
 </body>
 </html>

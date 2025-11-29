@@ -23,7 +23,16 @@
       "applicationUrl": "https://localhost:44368;http://localhost:49346",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
-      }      
+      }
+    },
+    "Simon": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "applicationUrl": "https://localhost:44389;http://localhost:3795",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Simon"
+      }
     }
   }
 }

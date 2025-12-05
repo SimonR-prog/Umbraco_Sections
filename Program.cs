@@ -1,3 +1,5 @@
+using Umbraco_Sections.Extensions;
+
 WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 
 builder.CreateUmbracoBuilder()
@@ -5,6 +7,8 @@ builder.CreateUmbracoBuilder()
     .AddWebsite()
     .AddComposers()
     .Build();
+
+builder.Services.AddSectionServices(builder.Configuration);
 
 WebApplication app = builder.Build();
 

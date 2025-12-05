@@ -1,0 +1,34 @@
+{
+  "$schema": "../../umbraco-package-schema.json",
+  "name": "Contact Section",
+  "version": "1.0.0",
+  "extensions": [
+    {
+      "type": "section",
+      "alias": "contact",
+      "name": "Contact",
+      "meta": {
+        "label": "Contact",
+        "pathname": "contact"
+      }
+    },
+    {
+      "type": "sectionView",
+      "alias": "contact.sectionView",
+      "name": "Contact View",
+      "elementName": "contact-section-view",
+      "js": "/app_plugins/contactsection/contact-section-view.js",
+      "meta": {
+        "label": "Contact",
+        "icon": "icon-chat",
+        "pathname": "list"
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.SectionAlias",
+          "match": "contact"
+        }
+      ]
+    }
+  ]
+}
